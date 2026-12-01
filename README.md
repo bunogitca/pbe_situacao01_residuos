@@ -3,7 +3,7 @@ A prefeitura de Amparo necessita realizar o Monitoramento de pontos de descarte 
 
 # Diagrama de classe
 Conceitual
-<img scr ="./docs./der_residuos.png">
+![imagem_daorinha](der_residuos.png)
 
 # Tecnologias
 |Tecnologias|Utilização|
