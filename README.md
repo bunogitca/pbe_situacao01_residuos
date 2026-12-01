@@ -23,7 +23,7 @@ Conceitual
 # Print dos testes com insomnia
 # Ocorrencias:
 Listar
-<img src="https://github.com/matheuszinpaiato-maker/sesi_pbe1_node_mariadb_residuos_2026/blob/main/docs/ocorrencias/listar-ocorrencias.png">
+![png](docs/ocorrencias/alterar-ocorrencias.png)
 Cadastrar
 <img src="https://github.com/matheuszinpaiato-maker/sesi_pbe1_node_mariadb_residuos_2026/blob/main/docs/ocorrencias/cadastrar-ocorrencias.png">
 Excluir
