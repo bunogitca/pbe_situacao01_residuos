@@ -1,4 +1,4 @@
-# sesi_pbe1_node_mariadb_residuos_2026
+# situacao01_residuos
 A prefeitura de Amparo necessita realizar o Monitoramento de pontos de descarte irregular, para isso desenvolva um sistema para registrar locais onde foram identificados descartes de lixo, entulho ou resíduos eletrônicos.
 
 # Diagrama de classe
