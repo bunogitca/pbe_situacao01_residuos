@@ -36,7 +36,7 @@ Resumo
 Listar
 ![png](docs/usuarios/listar-usuarios.png)
 Cadastrar
-![png](docs/usuarios/cadastrar-usuarios.png)
+![png](docs/usuarios/cadastar-usuarios.png)
 Excluir
 ![png](docs/usuarios/excluir.png)
 Alterar
