@@ -38,7 +38,7 @@ Listar
 Cadastrar
 ![png](docs/usuarios/cadastrar-usuarios.png)
 Excluir
-![png](docs/usuarios/excluir-usuarios.png)
+![png](docs/usuarios/excluir.png)
 Alterar
 ![png](docs/usuarios/alterar-usuarios.png)
 Login
