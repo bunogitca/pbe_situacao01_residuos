@@ -2,7 +2,7 @@
 
 # Diagrama de classe
 Conceitual
-![der_residuos.png](docs/der_residuos.png)
+![der_residuos.png](docs/der.png)
 
 # Tecnologias
 |Tecnologias|Utilização|
